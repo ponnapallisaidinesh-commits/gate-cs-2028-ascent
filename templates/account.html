@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153b48">
+<title>Ascent · GATE CS 2028</title>
+<link rel="stylesheet" href="/static/account.css">
+</head>
+<body data-token="{{session.token}}" data-config='{{providers|tojson}}' data-signed="{{signed|int}}" data-exists="{{exists}}">
+<main>
+<section class="landscape" aria-label="Ascent">
+<div class="brand"><svg viewBox="0 0 36 32" width="34" aria-hidden="true"><path fill="#ffac78" d="M0 30L16 2l4 7L8 30zm13 0L24 11l12 19h-8l-4-7-4 7z"/></svg>Ascent</div>
+<div class="intro"><span>GATE CS &nbsp; / &nbsp; 2028</span><h1>Your study<br>basecamp.</h1><p>Daily missions, notes and revision in one private workspace.</p></div>
+</section>
+<section class="panel"><div id="screen"></div><p role="status" id="status" aria-live="polite"></p></section>
+</main>
+<noscript>Enable JavaScript to use Ascent.</noscript>
+<script src="/static/account.js"></script>
+</body></html>

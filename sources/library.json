@@ -1,0 +1,762 @@
+{
+ "C-1": [
+  "https://cs50.harvard.edu/x/2025/notes/1/",
+  "Lecture 1 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-2": [
+  "https://cs50.harvard.edu/x/2025/notes/1/",
+  "Lecture 1 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-3": [
+  "https://cs50.harvard.edu/x/2025/notes/1/",
+  "Lecture 1 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-4": [
+  "https://cs50.harvard.edu/x/2025/notes/4/",
+  "Lecture 4 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-5": [
+  "https://cs50.harvard.edu/x/2025/notes/2/",
+  "Lecture 2 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-6": [
+  "https://cs50.harvard.edu/x/2025/notes/2/",
+  "Lecture 2 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-7": [
+  "https://cs50.harvard.edu/x/2025/notes/3/",
+  "Lecture 3 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "C-8": [
+  "https://cs50.harvard.edu/x/2025/notes/3/",
+  "Lecture 3 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "DS-1": [
+  "https://cs50.harvard.edu/x/2025/notes/5/",
+  "Lecture 5 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "DS-2": [
+  "https://cs50.harvard.edu/x/2025/notes/5/",
+  "Lecture 5 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "DS-3": [
+  "https://cs50.harvard.edu/x/2025/notes/5/",
+  "Lecture 5 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "DS-4": [
+  "https://cs50.harvard.edu/x/2025/notes/5/",
+  "Lecture 5 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "DS-5": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-5-binary-search-trees-bst-sort/",
+  "Lecture 5: Binary Search Trees, BST Sort",
+  "Lecture video"
+ ],
+ "DS-6": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-4-heaps-and-heap-sort/",
+  "Lecture 4: Heaps and Heap Sort",
+  "Lecture video"
+ ],
+ "DS-7": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-13-breadth-first-search-bfs/",
+  "Lecture 13: Breadth-First Search (BFS)",
+  "Lecture video"
+ ],
+ "DM-1": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-2": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-3": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-4": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-5": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-6": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-7": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-8": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-9": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-10": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-11": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-12": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-13": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "DM-14": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "LA-1": [
+  "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-3-multiplication-and-inverse-matrices/",
+  "Lecture 3: Multiplication and inverse matrices",
+  "Lecture video"
+ ],
+ "LA-2": [
+  "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-18-properties-of-determinants/",
+  "Lecture 18: Properties of determinants",
+  "Lecture video"
+ ],
+ "LA-3": [
+  "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-8-solving-ax-b-row-reduced-form-r/",
+  "Lecture 8: Solving Ax = b: row reduced form R",
+  "Lecture video"
+ ],
+ "LA-4": [
+  "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-21-eigenvalues-and-eigenvectors/",
+  "Lecture 21: Eigenvalues and eigenvectors",
+  "Lecture video"
+ ],
+ "LA-5": [
+  "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-4-factorization-into-a-lu/",
+  "Lecture 4: Factorization into A = LU",
+  "Lecture video"
+ ],
+ "CA-1": [
+  "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-5-exploring-the-infinite/part-a-lhospitals-rule-and-improper-integrals/",
+  "Part A: L'Hospital's Rule and Improper Integrals",
+  "Reading / lecture material"
+ ],
+ "CA-2": [
+  "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/",
+  "Part A: Definition and Basic Rules",
+  "Reading / lecture material"
+ ],
+ "CA-3": [
+  "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/part-b-optimization-related-rates-and-newtons-method/",
+  "Part B: Optimization, Related Rates and Newton's Method",
+  "Reading / lecture material"
+ ],
+ "CA-4": [
+  "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/part-c-mean-value-theorem-antiderivatives-and-differential-equations/",
+  "Part C: Mean Value Theorem, Antiderivatives and Differential Equations",
+  "Reading / lecture material"
+ ],
+ "CA-5": [
+  "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-a-definition-of-the-definite-integral-and-first-fundamental-theorem/",
+  "Part A: Definition of the Definite Integral and First Fundamental Theorem",
+  "Reading / lecture material"
+ ],
+ "PS-1": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-5/",
+  "Lecture 5: Discrete Random Variables; Probability Mass Functions; Expectati",
+  "Reading / lecture material"
+ ],
+ "PS-2": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-2/",
+  "Lecture 2: Conditioning and Bayes' Rule",
+  "Reading / lecture material"
+ ],
+ "PS-3": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-2/",
+  "Lecture 2: Conditioning and Bayes' Rule",
+  "Reading / lecture material"
+ ],
+ "PS-4": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-5/",
+  "Lecture 5: Discrete Random Variables; Probability Mass Functions; Expectati",
+  "Reading / lecture material"
+ ],
+ "PS-5": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-ii/lecture-8/",
+  "Lecture 8: Continuous Random Variables",
+  "Reading / lecture material"
+ ],
+ "PS-6": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-ii/lecture-8/",
+  "Lecture 8: Continuous Random Variables",
+  "Reading / lecture material"
+ ],
+ "PS-7": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-6/",
+  "Lecture 6: Discrete Random Variable Examples; Joint PMFs",
+  "Reading / lecture material"
+ ],
+ "PS-8": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-6/",
+  "Lecture 6: Discrete Random Variable Examples; Joint PMFs",
+  "Reading / lecture material"
+ ],
+ "DL-1": [
+  "https://computationstructures.org/lectures/combinational/combinational.html",
+  "L04: Combinational Logic",
+  "Reading / lecture material"
+ ],
+ "DL-2": [
+  "https://computationstructures.org/lectures/combinational/combinational.html",
+  "L04: Combinational Logic",
+  "Reading / lecture material"
+ ],
+ "DL-3": [
+  "https://computationstructures.org/lectures/combinational/combinational.html",
+  "L04: Combinational Logic",
+  "Reading / lecture material"
+ ],
+ "DL-4": [
+  "https://computationstructures.org/lectures/combinational/combinational.html",
+  "L04: Combinational Logic",
+  "Reading / lecture material"
+ ],
+ "DL-5": [
+  "https://computationstructures.org/lectures/sequential/sequential.html",
+  "L05: Sequential Logic",
+  "Reading / lecture material"
+ ],
+ "DL-6": [
+  "https://computationstructures.org/lectures/digital/digital.html",
+  "L02: The Digital Abstraction",
+  "Reading / lecture material"
+ ],
+ "DL-7": [
+  "https://computationstructures.org/lectures/digital/digital.html",
+  "L02: The Digital Abstraction",
+  "Reading / lecture material"
+ ],
+ "DL-8": [
+  "https://computationstructures.org/lectures/digital/digital.html",
+  "L02: The Digital Abstraction",
+  "Reading / lecture material"
+ ],
+ "CO-1": [
+  "https://computationstructures.org/lectures/isa/isa.html",
+  "L09: Instruction Set Architectures",
+  "Reading / lecture material"
+ ],
+ "CO-2": [
+  "https://computationstructures.org/lectures/beta/beta.html",
+  "L13: Building the Beta",
+  "Reading / lecture material"
+ ],
+ "CO-3": [
+  "https://computationstructures.org/lectures/beta/beta.html",
+  "L13: Building the Beta",
+  "Reading / lecture material"
+ ],
+ "CO-4": [
+  "https://computationstructures.org/lectures/caches/caches.html",
+  "L14: The Memory Hierarchy",
+  "Reading / lecture material"
+ ],
+ "CO-5": [
+  "https://computationstructures.org/lectures/caches/caches.html",
+  "L14: The Memory Hierarchy",
+  "Reading / lecture material"
+ ],
+ "CO-6": [
+  "https://computationstructures.org/lectures/caches/caches.html",
+  "L14: The Memory Hierarchy",
+  "Reading / lecture material"
+ ],
+ "CO-7": [
+  "https://computationstructures.org/lectures/interrupts/interrupts.html",
+  "L18: Devices and Interrupts",
+  "Reading / lecture material"
+ ],
+ "CO-8": [
+  "https://computationstructures.org/lectures/pbeta/pbeta.html",
+  "L15: Pipelining the Beta",
+  "Reading / lecture material"
+ ],
+ "CO-9": [
+  "https://computationstructures.org/lectures/pbeta/pbeta.html",
+  "L15: Pipelining the Beta",
+  "Reading / lecture material"
+ ],
+ "AL-1": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-1-algorithmic-thinking-peak-finding/",
+  "Lecture 1: Algorithmic Thinking, Peak Finding",
+  "Lecture video"
+ ],
+ "AL-2": [
+  "https://cs50.harvard.edu/x/2025/notes/3/",
+  "Lecture 3 - CS50x 2025",
+  "Reading / lecture material"
+ ],
+ "AL-3": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-3-insertion-sort-merge-sort/",
+  "Lecture 3: Insertion Sort, Merge Sort",
+  "Lecture video"
+ ],
+ "AL-4": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-7-counting-sort-radix-sort-lower-bounds-for-sorting/",
+  "Lecture 7: Counting Sort, Radix Sort, Lower Bounds for Sorting",
+  "Lecture video"
+ ],
+ "AL-5": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-8-hashing-with-chaining/",
+  "Lecture 8: Hashing with Chaining",
+  "Lecture video"
+ ],
+ "AL-6": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-3-insertion-sort-merge-sort/",
+  "Lecture 3: Insertion Sort, Merge Sort",
+  "Lecture video"
+ ],
+ "AL-7": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-16-dijkstra/",
+  "Lecture 16: Dijkstra",
+  "Lecture video"
+ ],
+ "AL-8": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-19-dynamic-programming-i-fibonacci-shortest-paths/",
+  "Lecture 19: Dynamic Programming I: Fibonacci, Shortest Paths",
+  "Lecture video"
+ ],
+ "AL-9": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-13-breadth-first-search-bfs/",
+  "Lecture 13: Breadth-First Search (BFS)",
+  "Lecture video"
+ ],
+ "AL-10": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-16-dijkstra/",
+  "Lecture 16: Dijkstra",
+  "Lecture video"
+ ],
+ "AL-11": [
+  "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/resources/lecture-16-dijkstra/",
+  "Lecture 16: Dijkstra",
+  "Lecture video"
+ ],
+ "OS-1": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf",
+  "cpu mechanisms",
+  "Reading / lecture material"
+ ],
+ "OS-2": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+  "cpu api",
+  "Reading / lecture material"
+ ],
+ "OS-3": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+  "threads intro",
+  "Reading / lecture material"
+ ],
+ "OS-4": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf",
+  "cpu api",
+  "Reading / lecture material"
+ ],
+ "OS-5": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf",
+  "threads intro",
+  "Reading / lecture material"
+ ],
+ "OS-6": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+  "threads sema",
+  "Reading / lecture material"
+ ],
+ "OS-7": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf",
+  "threads bugs",
+  "Reading / lecture material"
+ ],
+ "OS-8": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+  "cpu sched",
+  "Reading / lecture material"
+ ],
+ "OS-9": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf",
+  "file disks",
+  "Reading / lecture material"
+ ],
+ "OS-10": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+  "vm paging",
+  "Reading / lecture material"
+ ],
+ "OS-11": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf",
+  "vm beyondphys policy",
+  "Reading / lecture material"
+ ],
+ "OS-12": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf",
+  "file implementation",
+  "Reading / lecture material"
+ ],
+ "CN-1": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/1",
+  "Computer Networks and the Internet",
+  "Reading / lecture material"
+ ],
+ "CN-2": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/1",
+  "Computer Networks and the Internet",
+  "Reading / lecture material"
+ ],
+ "CN-3": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/1",
+  "Computer Networks and the Internet",
+  "Reading / lecture material"
+ ],
+ "CN-4": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/6",
+  "The Link Layer",
+  "Reading / lecture material"
+ ],
+ "CN-5": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/6",
+  "The Link Layer",
+  "Reading / lecture material"
+ ],
+ "CN-6": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/6",
+  "The Link Layer",
+  "Reading / lecture material"
+ ],
+ "CN-7": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/5",
+  "Network Layer - control plane",
+  "Reading / lecture material"
+ ],
+ "CN-8": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/5",
+  "Network Layer - control plane",
+  "Reading / lecture material"
+ ],
+ "CN-9": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/4",
+  "Network Layer - data plane",
+  "Reading / lecture material"
+ ],
+ "CN-10": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/4",
+  "Network Layer - data plane",
+  "Reading / lecture material"
+ ],
+ "CN-11": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/4",
+  "Network Layer - data plane",
+  "Reading / lecture material"
+ ],
+ "CN-12": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/3",
+  "Transport Layer",
+  "Reading / lecture material"
+ ],
+ "CN-13": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/3",
+  "Transport Layer",
+  "Reading / lecture material"
+ ],
+ "CN-14": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/3",
+  "Transport Layer",
+  "Reading / lecture material"
+ ],
+ "CN-15": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/2",
+  "The Application Layer",
+  "Reading / lecture material"
+ ],
+ "CN-16": [
+  "https://gaia.cs.umass.edu/kurose_ross/videos/2",
+  "The Application Layer",
+  "Reading / lecture material"
+ ],
+ "TC-1": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/introduction-finite-automata-regular-expressions/",
+  "Lecture 1: Introduction, Finite Automata, Regular Expressions",
+  "Lecture video"
+ ],
+ "TC-2": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/nondeterminism-closure-properties-regular-expressions-2192-finite-automata/",
+  "Lecture 2: Nondeterminism, Closure Properties, Regular Expressions \u2192 Finite",
+  "Lecture video"
+ ],
+ "TC-3": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/introduction-finite-automata-regular-expressions/",
+  "Lecture 1: Introduction, Finite Automata, Regular Expressions",
+  "Lecture video"
+ ],
+ "TC-4": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/regular-pumping-lemma-finite-automata-2192-regular-expressions-cfgs/",
+  "Lecture 3: Regular Pumping Lemma, Finite Automata \u2192 Regular Expressions, CF",
+  "Lecture video"
+ ],
+ "TC-5": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/regular-pumping-lemma-finite-automata-2192-regular-expressions-cfgs/",
+  "Lecture 3: Regular Pumping Lemma, Finite Automata \u2192 Regular Expressions, CF",
+  "Lecture video"
+ ],
+ "TC-6": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/pushdown-automata-cfg-2194-pda/",
+  "Lecture 4: Pushdown Automata, CFG \u2194 PDA",
+  "Lecture video"
+ ],
+ "TC-7": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/cf-pumping-lemma-turing-machines/",
+  "Lecture 5: CF Pumping Lemma, Turing Machines",
+  "Lecture video"
+ ],
+ "TC-8": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/tm-variants-church-turing-thesis/",
+  "Lecture 6: TM Variants, Church-Turing Thesis",
+  "Lecture video"
+ ],
+ "TC-9": [
+  "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/lecture-8-undecidability/",
+  "Lecture 8: Undecidability",
+  "Lecture video"
+ ],
+ "CD-1": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture03.pdf",
+  "lecture03",
+  "Reading / lecture material"
+ ],
+ "CD-2": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture07.pdf",
+  "lecture07",
+  "Reading / lecture material"
+ ],
+ "CD-3": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture07.pdf",
+  "lecture07",
+  "Reading / lecture material"
+ ],
+ "CD-4": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture08.pdf",
+  "lecture08",
+  "Reading / lecture material"
+ ],
+ "CD-5": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture06.pdf",
+  "lecture06",
+  "Reading / lecture material"
+ ],
+ "CD-6": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+  "lecture11",
+  "Reading / lecture material"
+ ],
+ "CD-7": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture14.pdf",
+  "lecture14",
+  "Reading / lecture material"
+ ],
+ "CD-8": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture14.pdf",
+  "lecture14",
+  "Reading / lecture material"
+ ],
+ "CD-9": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture15.pdf",
+  "lecture15",
+  "Reading / lecture material"
+ ],
+ "CD-10": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture15.pdf",
+  "lecture15",
+  "Reading / lecture material"
+ ],
+ "CD-11": [
+  "https://web.stanford.edu/class/cs143/lectures/lecture15.pdf",
+  "lecture15",
+  "Reading / lecture material"
+ ],
+ "DB-1": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-2": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-3": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-4": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-5": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/02-modernsql.pdf",
+  "02 modernsql",
+  "Reading / lecture material"
+ ],
+ "DB-6": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/02-modernsql.pdf",
+  "02 modernsql",
+  "Reading / lecture material"
+ ],
+ "DB-7": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-8": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/01-relationalmodel.pdf",
+  "01 relationalmodel",
+  "Reading / lecture material"
+ ],
+ "DB-9": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/03-storage1.pdf",
+  "03 storage1",
+  "Reading / lecture material"
+ ],
+ "DB-10": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/08-indexes1.pdf",
+  "08 indexes1",
+  "Reading / lecture material"
+ ],
+ "DB-11": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/16-concurrencycontrol.pdf",
+  "16 concurrencycontrol",
+  "Reading / lecture material"
+ ],
+ "DB-12": [
+  "https://15445.courses.cs.cmu.edu/fall2024/notes/17-twophaselocking.pdf",
+  "17 twophaselocking",
+  "Reading / lecture material"
+ ],
+ "GA-1": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-2": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-3": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-4": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-5": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-6": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-7": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-8": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-9": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "GA-10": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "GA-11": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-12": [
+  "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-1/",
+  "Lecture 1: Probability Models and Axioms",
+  "Reading / lecture material"
+ ],
+ "GA-13": [
+  "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
+  "Mathematics for Computer Science",
+  "Reading / lecture material"
+ ],
+ "GA-14": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-15": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-16": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ],
+ "GA-17": [
+  "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS1.pdf",
+  "CS1",
+  "Practice \u2022 GA Q1\u201310"
+ ]
+}

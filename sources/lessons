@@ -1,0 +1,167 @@
+C
+Integer operands divide with truncation toward zero. Convert before dividing to preserve fractions.|−7/2 gives −3. Casting that result to double still gives −3.0.
+Trace initialization, condition, body and update in order. A while loop may run zero times.|For i=1 and i<9 with i doubled each pass, the body sees 1,2,4,8.
+C passes argument values into fresh parameter objects. A local name can hide an outer name.|Changing a parameter from 3 to 5 leaves the caller’s integer at 3.
+A pointer holds an address. Dereferencing a valid pointer accesses the object there.|If p=&x and x=4, then (*p)++ changes x to 5.
+Array indices start at zero. A C string needs a trailing null byte.|char s[]="CS" occupies 3 bytes. strlen(s) is 2.
+Rows in a C rectangular array are contiguous. Offset in elements is row × column count + column.|For int a[3][4], a[2][1] is 9 integers from the beginning.
+Each recursive call has its own automatic locals. Pending operations resume in reverse call order.|Factorial of 3 with base case 0 creates four calls, then returns 1,1,2,6.
+Separate output before a call from output during unwinding.|Print n before and after f(n−1), stopping silently at zero. f(3) prints 321123.
+DS
+A stack removes the most recent live item. Track the top after each operation.|Push A,B, pop B, push C. The next two pops give C,A.
+A circular queue wraps indices modulo capacity. Specify whether one slot is reserved.|At index 4 in a five-slot buffer the next index is 0. With one empty slot only four items fit.
+Preserve the successor before replacing a link. In a doubly linked list repair both directions.|To bypass B in A↔B↔C set A.next=C and C.prev=A.
+Height counts edges on a longest root-to-leaf path under the edge convention. Inorder visits left, root, right.|Root B with leaves A,C has height 1 and preorder BAC.
+A strict BST keeps smaller keys left and larger keys right. Replace a two-child node by the minimum on its right, then remove that copy.|Deleting 5 with children 2 and 8 permits 8 as root over 2.
+A binary heap is complete and ordered along parent-child edges. Bubble an insertion upward.|Append 1 to min-heap [2,5,3]. Swap past 5 then 2 to obtain [1,2,3,5].
+Lists store neighbors in Θ(V+E) space. Matrices provide constant-time edge lookup in Θ(V²) space.|An undirected graph with four edges stores eight neighbor entries without self-loops.
+DM
+An implication fails exactly when its premise holds and its conclusion fails.|P→Q equals ¬P∨Q. Its contrapositive is ¬Q→¬P.
+Moving negation across a quantifier exchanges universal and existential quantifiers.|¬∀x∃y R(x,y) means ∃x∀y ¬R(x,y).
+Complements reverse union and intersection relative to a fixed universe.|Outside A∪B means outside both A and B.
+An equivalence relation is reflexive, symmetric and transitive. Its classes partition the set.|Congruence modulo 3 partitions integers into three residue classes.
+Injective means no output collisions. Surjective means every codomain value occurs.|x² on the reals misses negative values and maps ±1 to 1.
+A partial order is reflexive, antisymmetric and transitive. Hasse diagrams omit implied edges.|Under divisibility on {1,2,3,6}, 2 and 3 are incomparable.
+A lattice supplies a greatest lower bound and least upper bound for every pair.|Under subset order, meet is intersection and join is union.
+A monoid has a closed associative operation with identity. A group additionally supplies inverses.|Nonnegative integers under addition lack an inverse for 1. All integers form a group.
+In an undirected graph each search from an unvisited vertex discovers one component.|A triangle with two isolated vertices needs three searches.
+Matching edges share no endpoints. Maximum cardinality can exceed the size of a maximal matching.|In path 1–2–3–4, edge 2–3 alone is maximal. Edges 1–2 and 3–4 give two.
+Adjacent vertices require different colors. A clique bounds the chromatic number from below.|A triangle needs three colors. An even cycle needs two.
+Inclusion-exclusion subtracts intersections counted twice.|With 12 in A, 9 in B and 4 in both, the union has 17.
+Expand a recurrence until its base case, counting work at each level.|T(n)=2T(n/2)+n spends n per level for log₂n levels plus leaves, giving Θ(n log n).
+The coefficient of xⁿ in a product sums contributions whose degrees total n.|In (1+x)³, choose x from two factors in three ways, so [x²]=3.
+LA
+Multiply a row by a column using the dot product. Rank counts independent pivot rows.|Rows (1,2) and (2,4) give rank 1. The first row dotted with (3,1) gives 5.
+A row swap flips determinant sign. Adding a multiple of another row preserves it.|For rows (2,3),(1,4), determinant is 8−3=5.
+Compare ranks of A and [A b]. Equal ranks give consistency. Free variables give multiple solutions over the reals.|x+y=1 and 2x+2y=3 contradict each other after elimination.
+An eigenvector is nonzero and satisfies Av=λv. Solve det(A−λI)=0 first.|diag(2,3) scales (0,1) by 3, so it is a 3-eigenvector.
+Elimination multipliers populate unit lower triangular L. U contains the resulting rows. Pivoting may require PA=LU.|For rows (2,1),(4,5), multiplier 2 leaves second row (0,3).
+CA
+Limits describe nearby values. Cancel a common factor only away from its zero.|As x approaches 2, (x²−4)/(x−2) approaches 4 even though the quotient is undefined at 2.
+Differentiability implies continuity. Compare left and right slopes at a corner.|Absolute value is continuous at zero but its slopes are −1 and 1.
+Check stationary points, nondifferentiable points and included endpoints for absolute extrema.|For x² on [−1,2] the minimum is 0 at 0 and maximum is 4 at 2.
+Continuity on [a,b] and differentiability inside imply some interior derivative equals the secant slope.|For x² on [1,3] the slope is 4. Solve 2c=4 to get c=2.
+Evaluate a definite integral by subtracting endpoint values of an antiderivative. Signed regions can cancel.|Integral of 2x from 1 to 3 equals 9−1=8.
+PS
+Mean balances the sum, median splits ordered data and mode is most frequent. Population variance averages squared deviations.|For 1,1,4 the mean is 2, median and mode 1, population SD √2.
+Conditioning restricts the sample space. Divide intersection probability by the positive conditioning probability.|Given an even fair die roll, two of three outcomes exceed 2, so probability is 2/3.
+Bayes weights each prior by its likelihood, then normalizes across all causes.|Equal priors with likelihoods .8 and .2 yield posterior .8 for the first cause.
+Expectation weights values by probability. Linearity needs no independence.|A fair die averages 21/6=3.5. Two such dice total 7 in expectation.
+Uniform density is constant across its interval. Standardize a normal variable by subtracting μ and dividing by σ.|Uniform [0,4] puts 1/4 in [1,2]. For μ=10 and σ=2, x=14 gives z=2.
+Exponential waiting time at rate λ has survival exp(−λt) and mean 1/λ. The residual wait is memoryless.|At two arrivals per hour the chance of waiting over half an hour is exp(−1).
+A Poisson count with mean μ assigns probability exp(−μ)μᵏ/k! to k events.|At three events per hour, two hours have mean six and zero-event probability exp(−6).
+A binomial counts successes in n independent trials with fixed p. Multiply each pattern probability by the number of patterns.|Exactly two heads in three fair tosses has probability 3/8.
+DL
+Boolean absorption removes redundant product terms. Check identities on both input values.|X+XY=X(1+Y)=X.
+Karnaugh neighbors differ in one bit. Group powers of two, including wraparound, retaining only constant literals.|Minterms 00 and 10 combine to ¬B for variables A,B.
+Tabular minimization merges implicants differing in one fixed bit. Use a prime implicant chart to cover required minterms.|001 and 011 merge to 0–1, removing the middle literal.
+Combinational outputs depend only on current inputs. Build a truth table before simplifying.|Half-adder on 1,1 gives XOR sum 0 and AND carry 1.
+Sequential circuits store state. Evaluate all flip-flop inputs using the old state before updating together.|A D flip-flop fed ¬Q toggles on each active edge.
+In n-bit two’s complement the sign bit weighs −2ⁿ⁻¹. Scale the signed integer by 2⁻ᶠ for f fractional bits.|1100 with four bits means −4. With two fractional bits it means −1.
+Signed addition overflows if equal-sign operands yield an opposite-sign result.|Four-bit 0111+0001 produces 1000, outside the intended positive range.
+A normalized nonzero binary significand starts with 1. Shift the point and compensate with the exponent.|101.01₂=1.0101₂×2². With bias 127 the stored exponent is 129.
+CO
+Addressing modes determine where an operand comes from. Base-relative addressing adds a displacement.|With base 100 and displacement 12, effective address is 112. The data is read there.
+An ALU selects arithmetic or logic outputs. Subtraction can reuse an adder by complementing B and setting carry-in.|In four bits 5−3 uses 0101+1100+1, giving low bits 0010.
+Hardwired control computes signals with logic. Microprogrammed control reads sequences of control words.|A microinstruction may enable a register write while selecting an ALU result.
+Memory chips use low address bits internally and upper bits for selection in a contiguous mapping.|Four 1 KiB chips spanning 4 KiB use ten offset bits and two chip bits.
+Average access time equals hit time plus miss rate times extra miss penalty.|A 2 ns hit time and 5% misses costing 60 extra ns give 5 ns.
+Divide the byte address by block size to obtain a block number. Reduce modulo number of sets.|Byte 84 with 16-byte blocks maps to block 5, offset 4, set 1 among four sets.
+Interrupts signal service needs. DMA transfers blocks between devices and memory after CPU setup.|A disk can use DMA for a page and interrupt once on completion.
+An ideal k-stage pipeline takes k+n−1 cycles for n instructions, ignoring stalls.|Five stages finish ten instructions in 14 cycles. Latency of the first remains five.
+A RAW hazard needs an earlier result. Forwarding helps only when the value is ready in time.|A load followed by immediate use often needs one bubble in a classic five-stage pipeline.
+AL
+Worst-case complexity maximizes cost over inputs of equal size. Count auxiliary storage separately.|A scan uses Θ(n) worst-case time and Θ(1) extra space.
+Binary search preserves a candidate interval in sorted data. Discard the midpoint after a failed comparison.|Searching 7 in [1,3,5,7,9] compares 5 then 7 with floor midpoints.
+Merge sort combines ordered halves. Equal keys retain order if the left half wins ties.|Merging [1,4] and [2,3] compares 1:2, 4:2 and 4:3.
+Counting sort costs Θ(n+k) for k possible values. Radix sorting needs stable digit passes.|With k=n², initializing the counts alone defeats a linear-time target.
+Collisions arise when distinct keys share a slot. Linear probing checks successive slots cyclically.|Under mod 5, inserting 2,7,12 occupies 2,3,4.
+Combine the costs of all recursive calls with local split and merge work.|Binary search obeys T(n)=T(n/2)+Θ(1), giving Θ(log n).
+An exchange argument replaces an optimal first choice with a greedy choice while preserving feasibility.|For maximum nonoverlapping intervals, earliest finish leaves at least as much room as any other first interval.
+Define the state, base cases and dependency order. Store overlapping subproblem results.|With coins 1,3,4, amount 6 takes two 3s. Greedy 4+1+1 takes three coins.
+BFS uses a queue to discover distance layers. DFS explores one path before backtracking.|With edges A–B,A–C,B–D, BFS from A reaches D at distance 2.
+Kruskal processes undirected edges by weight, skipping cycles. A connected spanning tree has V−1 edges.|For a triangle weighted 2,3,7 choose 2 and 3 for total 5.
+Relax u→v when d[u]+w is smaller. Dijkstra requires nonnegative weights for its usual guarantee.|A→B costs 8 but A→C→B costs 3+2, so B improves to 5.
+OS
+A system call requests privileged kernel service through a controlled entry. A mode change need not switch processes.|Reading a file can enter the kernel and return to the same thread.
+A successful fork returns zero in the child and a positive child ID in the parent.|Two unconditional successful forks executed by all descendants give four processes including the original.
+Threads share an address space and open files, but have separate registers and stacks.|Two threads can modify one global counter while keeping independent loop indices.
+Shared memory avoids repeated message copying but needs synchronization. Pipes carry byte streams.|A parent can close its write end and read a child's output until all writers close.
+Races arise when outcomes depend on unsynchronized conflicting accesses.|Two load-add-store increments can both read 0 and store 1, losing one update.
+A semaphore wait consumes a permit or blocks. Signal releases a permit or wakes a waiter.|For a buffer of size 5 initialize empty=5, full=0, mutex=1.
+Deadlock needs mutual exclusion, hold-and-wait, no preemption and circular wait. A consistent lock order prevents cycles.|If everyone locks A before B, no holder of B waits for A while following that order.
+With one CPU burst, waiting equals completion minus arrival minus burst.|Arrival 2, burst 4, completion 9 gives turnaround 7 and wait 3.
+Seek distance sums absolute head movements. SSTF favors nearby requests but may starve distant ones.|From 50, servicing 60 then 30 moves 10+30=40 tracks.
+Paging preserves the offset and replaces a virtual page number with a frame number.|Address 2050 with 1 KiB pages means page 2, offset 2. Frame 5 yields 5122.
+A page fault occurs on a nonresident reference. FIFO evicts the earliest loaded page, LRU the least recently used.|With two empty frames and 1,2,1,3,1 FIFO faults four times, LRU three.
+Indexed allocation stores block pointers separately. Indirect blocks increase reach at a metadata cost.|A 4 KiB index with 4-byte pointers addresses 1024 data blocks.
+CN
+Each protocol layer offers a service above it and adds its own framing or headers.|TCP data becomes a segment, then an IP packet, then a link frame.
+Circuit switching reserves capacity. Datagram packets can route independently. Virtual circuits use established forwarding state.|A reserved 1 Mbps circuit retains its share even while its sender is idle.
+Transmission delay is bits/rate. Propagation delay is distance/speed.|1000 bytes over 2 Mbps takes 4 ms to transmit, before propagation.
+CRC uses polynomial division over GF(2) with XOR subtraction. Append as many check bits as the generator degree.|Generator 1011 has degree three and needs a three-bit remainder.
+Shared media need access rules. Collision detection and avoidance address different link constraints.|Classic shared Ethernet detects collisions. Switched full-duplex Ethernet does not need collision contention.
+A learning switch records the source port and looks up the destination.|An unknown unicast is normally flooded to other forwarding ports in its VLAN.
+Distance vector minimizes link cost plus the neighbor’s advertised distance.|Neighbor cost 2 plus advertised 5 beats a direct path of 9.
+Link-state routing floods topology and computes shortest paths locally.|If A–B costs 4 and A–C–B costs 1+2, A chooses C for B.
+IPv4 fragment offsets count eight-byte payload units. Each fragment needs its own header.|With MTU 1500 and a 20-byte header, 1480 payload bytes put the next offset at 185.
+An IPv4 /p prefix fixes p bits. Blocks must start on a proper boundary.|A /26 contains 64 addresses. A block starting at .64 ends at .127.
+Port translation maps private address-port pairs to public tuples and reverses replies.|Two internal clients using port 5000 can receive different external ports.
+The receive window protects receiver capacity. Outstanding unacknowledged data consumes window space.|With 8000 bytes advertised and 3000 outstanding, at most 5000 more fit before other limits.
+Congestion control limits bytes in flight using cwnd. Slow start roughly doubles per RTT under ideal ACK conditions.|With cwnd=6 MSS and rwnd=4 MSS the smaller bound is 4 MSS.
+A TCP server binds and listens before accepting a connection. The accepted socket handles that stream.|The listening socket stays available while a new descriptor serves the first client.
+DNS resolves names using cached or delegated records. TTL limits cache reuse.|A cached record with 60 seconds remaining can answer another query 20 seconds later.
+Persistent HTTP can reuse a connection for multiple objects. Count handshakes separately from requests.|Ignoring DNS, TLS and transfer, sequential HTTP/1.1 on fresh TCP takes one handshake RTT plus one per object.
+TC
+Regular expressions combine union, concatenation and Kleene star. Star permits zero repetitions.|(a+b)*ab describes binary-letter strings ending in ab when + denotes union.
+Subset construction tracks all possible NFA states. Include epsilon closure before and after moves.|An n-state NFA has at most 2ⁿ reachable DFA subsets.
+Remove unreachable states then split groups whose transitions lead to distinguishable classes.|Accepting and rejecting states are distinguished by the empty suffix.
+To refute regularity, choose a long word and defeat every permitted split by pumping.|For aᵖbᵖ the first p symbols are a. Removing a nonempty pumped part there breaks equality.
+A CFG derivation replaces a nonterminal by a production right side.|S→aSb or ε derives aabb via aSb then aaSbb then aabb.
+A PDA uses a stack for unbounded nested matching.|For aⁿbⁿ push per a, pop per b and reject a return to a after the b phase.
+For CFL pumping, two pieces repeat together inside a bounded window.|In aᵖbᵖcᵖ the window spans at most two blocks. Pumping down leaves one count unchanged and reduces another.
+A Turing transition reads a symbol, writes, changes state and moves the head.|A machine scanning right over 1s and writing 1 at the first blank increments a unary number.
+Reduce a known undecidable problem to the target to prove hardness. A decider must halt on every input.|A halting decider would enable a machine that loops exactly when predicted to halt on itself, a contradiction.
+CD
+A lexer groups characters into tokens, commonly using longest match followed by rule priority.|With both operators available, >= is one token instead of two.
+FIRST gives possible leading terminals. FOLLOW gives terminals that may immediately succeed a nonterminal.|In S→Ab and A→a or ε, FIRST(A)={a,ε} and FOLLOW(A)={b}.
+An LL(1) table uses FIRST of a production and FOLLOW of its left side if nullable.|For A→a or ε with FOLLOW(A)={b}, lookahead b selects ε.
+Shift pushes input. Reduce replaces a handle by its production left side.|For E→id, shift id then reduce to E before accepting at end of input.
+Attribute rules attach meaning to syntax. Synthesized values flow from children to parent.|For E→E₁+T, combine child values 2 and 3 into 5.
+An activation record holds per-call state. A dynamic link identifies the caller frame.|Three active recursive calls require distinct locals in the ordinary stack model.
+Three-address code breaks nested expressions into elementary operations with temporaries.|For x=a+b*c emit t=b*c then x=a+t.
+Local optimization transforms a basic block while preserving observable behavior.|For ordinary integers replace t=3*4 by t=12 before propagating it.
+Constant propagation retains a constant at a join only when all reachable inputs agree.|If x is 2 along both paths, x+1 folds to 3. A path with x=5 prevents this.
+Liveness flows backward. IN=USE ∪ (OUT−DEF) and OUT unions successor inputs.|For x=y+1 with OUT={x,z}, IN={y,z}.
+Reuse a computed expression only if its operands and relevant memory remain unchanged along every path.|After t=a+b and a=a+1, computing a+b again cannot reuse t.
+DB
+Entities become relations. A many-to-many relationship generally needs a linking table.|Enrollment(student,course) references both tables and can store a grade.
+A candidate key is a minimal superkey. A foreign key constrains references to another key.|If ID alone identifies rows, (ID,name) is a superkey but lacks minimality.
+Selection filters rows and projection keeps columns. Classical relational algebra removes duplicates.|Projecting department from two CS rows gives one CS tuple.
+Tuple calculus specifies a predicate over tuples. Restrict outputs to a finite domain.|{t : Student(t) ∧ t.year=2} selects second-year students.
+An inner join pairs every matching combination. A left join additionally keeps unmatched left rows with nulls.|Two left and three right rows sharing one key contribute six matches.
+WHERE filters rows before grouping. HAVING filters groups. COUNT(column) ignores nulls.|For values 2,NULL,2 the row count is 3, column count 2 and distinct nonnull count 1.
+Compute attribute closure by adding right sides until no applicable dependency changes the set.|A→B and B→C give A⁺={A,B,C} in ABC.
+BCNF requires every nontrivial determinant to be a superkey. Check lossless join separately from dependency preservation.|For ABC with A→B and B→C, split into BC and AB. Shared B determines BC, ensuring losslessness.
+Heap files favor insertion. Sorted files support ordered scans but may require costly maintenance.|A full scan of 40 uncached data pages needs 40 page reads excluding metadata.
+B+ trees store data entries at leaves and use internal separators. Linked leaves support ranges.|A root, one internal level and a leaf require three uncached index page reads before any separate data lookup.
+Construct a precedence edge for ordered conflicting operations from different transactions. Acyclic means conflict serializable.|W₁(X),R₂(X),W₂(Y),R₁(Y) creates both directions and a cycle.
+Two-phase locking acquires locks before a shrinking phase. Strict 2PL holds exclusive locks until commit or abort.|A reader requesting a shared lock on X waits while another transaction holds its exclusive lock.
+GA
+Identify the grammatical subject before choosing verb number. Ignore intervening modifiers.|The list of topics is long. List is singular.
+Adjectives qualify nouns, prepositions express relationships and conjunctions connect units.|In a quiet room, quiet modifies room and in introduces the location.
+Infer a word’s role and polarity before testing synonyms or antonyms.|A protagonist leads a story. An antagonist opposes that character.
+Track pronoun references, time markers and cause before ordering sentences.|A sentence introducing a new experiment normally precedes one saying this experiment failed.
+Read scales and units first. A pie sector represents its angle divided by 360 of the total.|A 90° sector of 240 responses represents 60.
+For a plot, fix the other coordinates before reading variation along one axis.|For z=x+2y at fixed y=1, changing x from 2 to 5 raises z by 3.
+Successive percentage changes multiply scale factors. The second base may differ.|A 20% increase followed by 20% decrease gives 1.2×0.8=0.96, a 4% loss.
+Products become sums under logarithms with a common valid base and positive arguments.|log₂8+log₂4=log₂32=5.
+Order matters for permutations. Divide by r! for unordered choices of r distinct objects.|From five people choose two in 10 ways, or assign two distinct offices in 20 ways.
+A geometric sum of n terms starting at a is a(1−rⁿ)/(1−r) for r≠1.|3+6+12+24=3(16−1)=45.
+Uniform scaling by k multiplies areas by k² and volumes by k³.|Doubling a cube’s side multiplies surface area by four and volume by eight.
+Use favorable outcomes divided by total outcomes only when equally likely.|Two fair independent coins give four ordered outcomes, two with exactly one head.
+Deduction follows logically necessary consequences. Induction infers a plausible pattern from examples.|All squares are rectangles does not imply all rectangles are squares.
+Identify the transformation linking each pair, then check it against every example.|If each number maps to its square plus one, 3 maps to 10 and 5 to 26.
+Translation preserves orientation and length. Reflection reverses handedness.|A 90° counterclockwise rotation about the origin maps (2,1) to (−1,2).
+Check faces, edges and adjacency before combining pieces. Shared internal faces disappear from the surface.|Joining two unit cubes along a face leaves 12−2=10 exposed square faces.
+Undo folds in reverse order by reflection. A cut on a crease may coincide with its mirror.|Two perpendicular half-folds with one interior punch through four layers give four holes after unfolding.

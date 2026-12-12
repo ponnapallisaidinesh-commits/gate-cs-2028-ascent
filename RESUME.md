@@ -1,0 +1,3 @@
+# Continue the free edition
+
+Read README.md, FREE_SETUP.md and PROJECT_STATUS.md. Use only the free Netlify/Supabase target and do not enable billing or SMS. Run npm ci, npm test and the build and offline checks in FREE_SETUP.md. Continue in place from the latest Git checkpoint. Never commit credentials, publish a private working tree, import into a nonempty cloud workspace or modify the original SQLite database. Update .release-files deliberately when adding files. Recheck the public ZIP and commit verified changes. Require separate authorization before publication, live transfer or deployment.
